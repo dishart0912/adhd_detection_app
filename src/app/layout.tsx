@@ -17,11 +17,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="bg-white text-gray-900 dark:bg-black dark:text-white transition-colors">
+      <body className="bg-background text-foreground transition-colors">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={true}>
           <Providers>
             <Navbar />
-            {children}
+            <main className="pt-16">
+              {children}
+            </main>
             <Footer />
           </Providers>
         </ThemeProvider>

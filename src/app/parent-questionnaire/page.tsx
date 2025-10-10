@@ -119,7 +119,7 @@ export default function ParentQuestionnaire() {
                       />
                       {/* Custom circle */}
                       <span className="w-4 h-4 inline-block rounded-full border-2 border-blue-600 
-                     dark:border-white peer-checked:bg-blue-600 dark:peer-checked:bg-white transition-colors"></span>
+                     dark:border-red-50 peer-checked:bg-blue-600 dark:peer-checked:bg-white transition-colors"></span>
                     </span>
                     <span className="text-gray-700 dark:text-gray-200">{option}</span>
                   </label>
