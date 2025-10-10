@@ -22,12 +22,21 @@ export default function Home() {
               parents to understand ADHD. Start our interactive assessment to
               gain clarity and access resources tailored to your child.
             </p>
-            <Link
-              href="/games"
-              className="inline-block bg-gradient-to-r from-blue-500 to-purple-500 text-white px-6 py-3 rounded-full font-semibold shadow hover:shadow-md hover:scale-[1.02] transition"
-            >
-              Start the Test
-            </Link>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Link
+                href="/parent-questionnaire"
+                className="inline-block bg-gradient-to-r from-blue-500 to-purple-500 text-white px-6 py-3 rounded-full font-semibold shadow hover:shadow-md hover:scale-[1.02] transition text-center"
+              >
+                Parents Questionnaire
+              </Link>
+
+              <Link
+                href="/games"
+                className="inline-block bg-gradient-to-r from-blue-500 to-purple-500 text-white px-6 py-3 rounded-full font-semibold shadow hover:shadow-md hover:scale-[1.02] transition text-center"
+              >
+                Start the Test
+              </Link>
+            </div>
           </div>
           <div className="flex justify-center">
             <Image
