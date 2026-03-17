@@ -931,7 +931,8 @@ function generatePDF(personName) {
     y += 10;
     doc.setFont("helvetica", "normal");
     doc.setFontSize(13);
-    doc.text(latestPredictionText, 15, y);
+    const cleanText = latestPredictionText.replace(/[^\x00-\x7F]/g, "");
+doc.text(cleanText, 15, y);
     y += 10;
   }
 
